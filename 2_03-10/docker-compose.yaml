@@ -1,0 +1,10 @@
+services:
+  backend:
+    image: lucasswier/example-backend
+    ports:
+      - 8080:8080
+
+  frontend:
+    image: lucasswier/example-frontend
+    ports:
+      - 5000:5000
