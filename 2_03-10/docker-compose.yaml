@@ -1,6 +1,9 @@
 services:
   backend:
     image: lucasswier/example-backend
+    environment:
+      - REDIS_HOST=redis
+    restart: unless-stopped
     ports:
       - 8080:8080
 
@@ -8,3 +11,7 @@ services:
     image: lucasswier/example-frontend
     ports:
       - 5000:5000
+
+  redis:
+    image: redis
+    restart: unless-stopped
