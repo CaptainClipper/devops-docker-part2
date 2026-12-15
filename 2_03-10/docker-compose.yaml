@@ -9,13 +9,9 @@ services:
       - POSTGRES_DATABASE=postgres
       - REQUEST_ORIGIN=http://localhost:8000
     restart: unless-stopped
-    ports:
-      - 8080:8080
 
   frontend:
     image: lucasswier/example-frontend
-    ports:
-      - 5000:5000
 
   redis:
     image: redis
